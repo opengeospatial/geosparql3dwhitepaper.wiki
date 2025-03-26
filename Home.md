@@ -15,7 +15,8 @@ This section is for collecting references to relevant documentation, papers, and
 * [3D TOPOLOGICAL SUPPORT IN SPATIAL DATABASES: AN OVERVIEW](https://www.int-arch-photogramm-remote-sens-spatial-inf-sci.net/XLVI-4-W5-2021/473/2021/isprs-archives-XLVI-4-W5-2021-473-2021.pdf)
 * [3D Topological Relations for 3D Spatial Analysis](http://vigir.missouri.edu/~gdesouza/Research/Conference_CDs/IEEE_CyberIntSys_2008/PDFFILES/Papers/P1139.pdf)
 * [A 25-Intersection Model for Representing Topological Relations between Simple Spatial Objects in 3-D Space](https://www.researchgate.net/publication/332281795_A_25-Intersection_Model_for_Representing_Topological_Relations_between_Simple_Spatial_Objects_in_3-D_Space)
-* [Extension of RCC*-9 to Complex and Three-Dimensional Features and Its Reasoning System]()
+* [Extension of RCC*-9 to Complex and Three-Dimensional Features and Its Reasoning System](https://www.mdpi.com/2220-9964/13/1/25)
+* [Topological Relationships and Their Use](https://pure.tudelft.nl/ws/files/9022748/TopologicalRelationshipsTheirUse.pdf)
 
 ## Visualisation
 * [Towards knowledge-based geovisualisation using Semantic Web technologies: a knowledge representation approach coupling ontologies and rules](https://doi.org/10.1080/17538947.2019.1604835)
