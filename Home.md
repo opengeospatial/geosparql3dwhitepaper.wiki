@@ -6,6 +6,7 @@ This section is for collecting references to relevant documentation, papers, and
 ## Implementations
 * [PostGIS 3D Geomeries](https://postgis.net/workshops/postgis-intro/3d.html)
 * [Oracle Spatial Three-Dimensional Spatial Objects](https://docs.oracle.com/en/database/oracle/oracle-database/23/spatl/three-dimensional-spatial-objects.html)
+* [ArcGIS Pro 3D objects](https://pro.arcgis.com/en/pro-app/latest/help/data/3d-objects/what-is-a-3d-object-feature-class-.htm)
 
 ## 3D spatial relationships
 
@@ -13,4 +14,5 @@ This section is for collecting references to relevant documentation, papers, and
 * [The representation and judgment of binary topological relations between regions and lines in three dimensional space](https://ieeexplore.ieee.org/document/5602369/) (requires subscription)
 * [3D Solids and Their Management In DBMS](https://link.springer.com/chapter/10.1007/978-3-540-72135-2_16) (requires subscription)
 * [3D TOPOLOGICAL SUPPORT IN SPATIAL DATABASES: AN OVERVIEW](https://www.int-arch-photogramm-remote-sens-spatial-inf-sci.net/XLVI-4-W5-2021/473/2021/isprs-archives-XLVI-4-W5-2021-473-2021.pdf)
-* [3D Topological Relations for 3D Spatial Analysis]()
+* [3D Topological Relations for 3D Spatial Analysis](http://vigir.missouri.edu/~gdesouza/Research/Conference_CDs/IEEE_CyberIntSys_2008/PDFFILES/Papers/P1139.pdf)
+* 
