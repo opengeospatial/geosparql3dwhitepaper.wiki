@@ -1,4 +1,4 @@
-Welcome to the geosparql3dwhitepaper wiki!
+Welcome to the GeoSPARQL 3D whitepaper wiki!
 
 # References
 This section is for collecting references to relevant documentation, papers, and other sources of information.
