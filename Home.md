@@ -17,6 +17,7 @@ This section is for collecting references to relevant documentation, papers, and
 * [A 25-Intersection Model for Representing Topological Relations between Simple Spatial Objects in 3-D Space](https://www.researchgate.net/publication/332281795_A_25-Intersection_Model_for_Representing_Topological_Relations_between_Simple_Spatial_Objects_in_3-D_Space)
 * [Extension of RCC*-9 to Complex and Three-Dimensional Features and Its Reasoning System](https://www.mdpi.com/2220-9964/13/1/25)
 * [Topological Relationships and Their Use](https://pure.tudelft.nl/ws/files/9022748/TopologicalRelationshipsTheirUse.pdf)
+* [Extruding building footprints to create topologically consistent 3D city models](https://repository.tudelft.nl/file/File_a8d44f7c-b6d5-4746-9f23-3f3fc71b76ae)
 
 ## Visualisation
 * [Towards knowledge-based geovisualisation using Semantic Web technologies: a knowledge representation approach coupling ontologies and rules](https://doi.org/10.1080/17538947.2019.1604835)
@@ -24,4 +25,10 @@ This section is for collecting references to relevant documentation, papers, and
 ## BIM
 * [BimSPARQL: Domain-specific functional SPARQL extensions for querying RDF building data](https://semantic-web-journal.net/system/files/swj1720.pdf)
 
+## OGC standards for spatial objects with 3D support
+* GML
+* CityGML
+* CityJSON
+* CityRDF (an OGC work item under consideration by the CityGML SWG)
+* OGC API GeoVolumes (draft)
 
