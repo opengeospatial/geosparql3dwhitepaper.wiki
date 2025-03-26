@@ -1,1 +1,16 @@
 Welcome to the geosparql3dwhitepaper wiki!
+
+# References
+This section is for collecting references to relevant documentation, papers, and other sources of information.
+
+## Implementations
+* [PostGIS 3D Geomeries](https://postgis.net/workshops/postgis-intro/3d.html)
+* [Oracle Spatial Three-Dimensional Spatial Objects](https://docs.oracle.com/en/database/oracle/oracle-database/23/spatl/three-dimensional-spatial-objects.html)
+
+## 3D spatial relationships
+
+* [3D SPATIAL RELATIONSHIPS MODEL:A USEFUL CONCEPT FOR 3D CADASTRE?](http://www.gdmc.nl/publications/2001/3D_spatial_relationships.pdf)
+* [The representation and judgment of binary topological relations between regions and lines in three dimensional space](https://ieeexplore.ieee.org/document/5602369/) (requires subscription)
+* [3D Solids and Their Management In DBMS](https://link.springer.com/chapter/10.1007/978-3-540-72135-2_16) (requires subscription)
+* [3D TOPOLOGICAL SUPPORT IN SPATIAL DATABASES: AN OVERVIEW](https://www.int-arch-photogramm-remote-sens-spatial-inf-sci.net/XLVI-4-W5-2021/473/2021/isprs-archives-XLVI-4-W5-2021-473-2021.pdf)
+* [3D Topological Relations for 3D Spatial Analysis]()
